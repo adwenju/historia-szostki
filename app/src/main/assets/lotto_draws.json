@@ -1,0 +1,34 @@
+[
+  {
+    "date": "2020-03-17",
+    "drawNumber": 6390,
+    "numbers": [3, 11, 19, 28, 33, 45],
+    "jackpotLabel": "5,1 mln zł",
+    "whatItCouldBuy": "niewielkie mieszkanie i kilka lat spokojnych poranków",
+    "reflection": "Czasem największą wygraną jest możliwość wyboru własnego rytmu dnia."
+  },
+  {
+    "date": "2022-01-25",
+    "drawNumber": 6679,
+    "numbers": [1, 6, 8, 35, 38, 49],
+    "jackpotLabel": "2,3 mln zł",
+    "whatItCouldBuy": "solidny samochód klasy średniej i duży zapas spokoju",
+    "reflection": "Nie każda wielka zmiana zaczyna się od wygranej. Czasem zaczyna się od odwagi."
+  },
+  {
+    "date": "2023-09-02",
+    "drawNumber": 6898,
+    "numbers": [7, 12, 14, 21, 31, 44],
+    "jackpotLabel": "9,8 mln zł",
+    "whatItCouldBuy": "dom pod miastem, podróż dookoła świata i jeszcze czas na oddech",
+    "reflection": "Liczby bywają przypadkiem. Sens nadaje im to, co robimy potem."
+  },
+  {
+    "date": "2024-06-11",
+    "drawNumber": 7012,
+    "numbers": [2, 16, 25, 29, 40, 47],
+    "jackpotLabel": "12,4 mln zł",
+    "whatItCouldBuy": "bezpieczny start nowego rozdziału i przestrzeń na spełnianie marzeń",
+    "reflection": "Nie wszystko da się przeliczyć. Najcenniejsze chwile i tak zostają poza tabelą."
+  }
+]
